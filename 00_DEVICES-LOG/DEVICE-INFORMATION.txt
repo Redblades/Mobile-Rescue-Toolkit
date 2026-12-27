@@ -1,0 +1,8 @@
+Enter your basic information here:
+
+device name:
+device model:
+the problem:
+the solution:
+
+Copy this file to be able to do more analysis(copy the file while it is blank).
