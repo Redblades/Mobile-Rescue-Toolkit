@@ -2,13 +2,12 @@
 
 An independent Android toolkit focused on device maintenance, diagnostics, troubleshooting and recovery.
 
-"Status" (https://img.shields.io/badge/Status-In%20Development-orange)
-"Platform" (https://img.shields.io/badge/Platform-Android-green)
-"License" (https://img.shields.io/badge/License-GPL--3.0-blue)
-
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Platform](https://img.shields.io/badge/Platform-Android-green)
+![License](https://img.shields.io/badge/License-GPL--3.0-blue)
 ---
 
-About
+## About
 
 Mobile Rescue Toolkit is an independent project designed to bring together tools, applications, scripts and resources for Android device maintenance and management.
 
@@ -16,7 +15,7 @@ The project aims to provide an organized collection of utilities that can help u
 
 One of its main goals is to provide offline accessibility, allowing users to access bundled resources without depending on an internet connection.
 
-Objectives
+## Objectives
 
 The main objectives of Mobile Rescue Toolkit are:
 
@@ -27,7 +26,7 @@ The main objectives of Mobile Rescue Toolkit are:
 - Encourage transparency, accessibility and knowledge sharing.
 - Support users interested in understanding and managing their devices.
 
-Main Areas
+## Main Areas
 
 The project focuses on the following areas:
 
@@ -41,7 +40,7 @@ Scripts| Utility scripts and automation resources
 
 These areas represent the project's intended scope and may change during development.
 
-Offline Accessibility
+## Offline Accessibility
 
 Mobile Rescue Toolkit aims to minimize internet dependency by including selected applications, documentation and resources directly in its distribution package.
 
@@ -49,7 +48,7 @@ This allows users to access available resources even when an internet connection
 
 Some operations may still require internet access, external dependencies or a computer.
 
-Development Status
+## Development Status
 
 <badge color="warning">In Development</badge>
 
@@ -59,13 +58,13 @@ Its structure, features, documentation and included resources are subject to cha
 
 This repository represents an ongoing independent development project, not a finished product.
 
-Compatibility
+## Compatibility
 
 Compatibility depends on the Android version, device manufacturer, hardware capabilities and individual application requirements.
 
 Not every included tool or procedure is guaranteed to work on every Android device.
 
-Safety Notice
+## Safety Notice
 
 Some Android maintenance and recovery operations may cause data loss or affect device functionality.
 
@@ -79,7 +78,7 @@ Users should:
 
 The project is provided without guarantees of compatibility or fitness for a particular purpose.
 
-Contributions
+## Contributions
 
 Contributions, suggestions, bug reports and improvements are welcome.
 
@@ -87,7 +86,7 @@ You are free to study, modify and redistribute this project under the terms of i
 
 When redistributing modified versions, preserve the original copyright notices, identify your modifications and comply with the applicable license requirements.
 
-License
+## License
 
 Mobile Rescue Toolkit is licensed under the GNU General Public License v3.0 (GPL-3.0-only).
 
