@@ -1,4 +1,4 @@
-📱 Mobile Rescue Toolkit
+## 📱 Mobile Rescue Toolkit
 
 An independent Android toolkit focused on device maintenance, diagnostics, troubleshooting and recovery.
 
